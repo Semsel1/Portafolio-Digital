@@ -4,39 +4,42 @@
     <link rel="icon" type="image/png" href="icono 2.jpg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Digital | Teoría de las Organizaciones</title>
+    <title>Portafolio Digital | Lesmes Landáez</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  
     <button class="menu-btn" onclick="toggleMenu()">☰ Menú</button>
 
-   
     <aside id="sidebar" class="sidebar">
         <div class="sidebar-header">
             <h3>Contenido</h3>
             <button class="close-btn" onclick="toggleMenu()">&times;</button>
         </div>
         <nav>
-            <a href="#inicio" onclick="toggleMenu()">Inicio</a>
-            <a href="#presentacion" onclick="toggleMenu()">Presentación</a>
-            <a href="#actividades" onclick="toggleMenu()">Actividades</a>
-            <a href="#actividad1">1. Actividad 1: Huella Digital</a>
+            <a href="#inicio">Inicio</a>
+            <a href="#presentacion">Presentación</a>
+            <a href="#areas">Áreas del Portafolio</a>
+            <a href="#teoria-organizaciones">1. Teoría de las Organizaciones</a>
+            <a href="#actividad1" class="sub-item">
+                <span class="num">1.1.</span> Actividad 1: Huella Digital
+            </a>
             <a href="#investigacion-personal" class="sub-item">
-                <span class="num">1.1.</span> Investigación personal "Lesmes Landáez"
+                <span class="num">1.1.1.</span> Investigación personal "Lesmes Landáez"
             </a>
             <a href="#ensayo-reflexivo" class="sub-item">
-                <span class="num">1.2.</span> Ensayo reflexivo
+                <span class="num">1.1.2.</span> Ensayo reflexivo
             </a>
+            <a href="#informatica-educacion">2. Informática y Educación</a>
+            <a href="#administracion-escolar">3. Administración Escolar</a>
+            <a href="#musica-profesional">4. Música y Contrabajo</a>
         </nav>
     </aside>
 
-   
     <header id="inicio">
-        <span class="badge">Teoría de las Organizaciones - UCV</span>
-        <h1>BIENVENIDO A MI PORTAFOLIO DIGITAL</h1>
-        <p>En este espacio podremos observar y conocer todas las actividades presentadas para la cátedra de Teoría de las Organizaciones por mi parte, Lesmes Landáez.</p>
+        <span class="badge">Educación (UCV) · Gestión · Contrabajo</span>
+        <h1>PORTAFOLIO DIGITAL | LESMES LANDÁEZ</h1>
+        <p>Espacio general donde reúno mi recorrido académico en la Universidad Central de Venezuela, mis proyectos educativos y mi trayectoria profesional en la música.</p>
         
         <a href="#presentacion" class="scroll-indicator" aria-label="Bajar a presentación">
             <span>Explorar</span>
@@ -47,21 +50,26 @@
     <main>
         <section id="presentacion">
             <h2>Presentación</h2>
-            <p> Mi nombre es Lesmes Landáez, tengo 26 años, soy estudiante de Educación en la Universidad Central de Venezuela. Además de eso, también soy músico y profesor de música, específicamente del contrabajo. Luego de presentarme por acá, les dejo la recopilación de mis trabajos y presentaciones para esta cátedra; espero sea de su agrado, al igual que esta página web. </p>
+            <p>Mi nombre es Lesmes Landáez, tengo 26 años y estudio Educación en la Universidad Central de Venezuela (UCV). Además de mi formación académica, soy músico y profesor de música, específicamente del contrabajo. Este portafolio reúne mis trabajos y avances en distintas áreas clave de mi desarrollo:</p>
+            <ul id="areas">
+                <li><strong>Teoría de las Organizaciones:</strong> análisis organizacional, identidad digital y ensayos reflexivos.</li>
+                <li><strong>Informática y Educación:</strong> integración tecnológica, recursos digitales y reflexión sobre las TIC en contextos educativos.</li>
+                <li><strong>Administración Escolar:</strong> gestión institucional, procesos administrativos y dinámica de centros educativos.</li>
+                <li><strong>Música y Contrabajo:</strong> práctica orquestal, repertorio, técnica y docencia musical.</li>
+            </ul>
         </section>
 
- <section id="actividades">
+        <!-- 1. TEORÍA DE LAS ORGANIZACIONES (Con acordeón funcional para actividades) -->
+        <section id="teoria-organizaciones">
             <h2 onclick="toggleActivities()">
-                Actividades <span id="arrow-icon" style="font-size: 0.8rem; transition: transform 0.3s ease;">▼</span>
+                1. Teoría de las Organizaciones <span id="arrow-icon" style="font-size: 0.8rem; transition: transform 0.3s ease;">▼</span>
             </h2>
             
-            <!-- Contenedor que estará oculto por defecto -->
             <div class="activities-content" id="activitiesContent">
                 <div class="activity-card" id="actividad1">
                     <h3>Actividad 1: Huella Digital</h3>
                     <p>Análisis y reflexión sobre la identidad y el rastro digital en los entornos organizacionales.</p>
                     
-                    <!-- Subsección 1.1 -->
                     <div class="activity-step" id="investigacion-personal">
                         <h4>1.1. Investigación personal "Lesmes Landáez"</h4>
                         <p>A continuación, se presenta la captura de pantalla correspondiente al registro de la búsqueda realizada en la web:</p>
@@ -70,232 +78,132 @@
                             <img src="busqueda-google.png" alt="Captura de pantalla de la búsqueda en Google sobre huella digital">
                         </div>
                     </div>
-                    <!-- Subsección 1.2 -->
+
                     <div class="activity-step" id="ensayo-reflexivo">
                         <h4>1.2. Ensayo reflexivo</h4>
                         <p>Análisis crítico y reflexión sobre la huella digital y su impacto en las organizaciones contemporáneas (7 páginas).</p>
                         
-                        <!-- Barra de acciones del PDF -->
                         <div class="pdf-actions">
                             <a href="ensayo-reflexivo.pdf" target="_blank" class="pdf-btn">
                                 📄 Abrir ensayo en pantalla completa (PDF)
                             </a>
                         </div>
 
-                        <!-- Vista previa incrustada -->
                         <div class="pdf-preview-container">
                             <iframe src="https://docs.google.com/gview?url=https://semsel1.github.io/Portafolio-Digital/ensayo-reflexivo.pdf&embedded=true" title="Vista previa del Ensayo Reflexivo" style="width:100%; height:100%; border:none;">
-    <p>Tu navegador no soporta la vista previa. <a href="ensayo-reflexivo.pdf" target="_blank">Haz clic aquí para abrirlo</a>.</p>
-</iframe>
+                                <p>Tu navegador no soporta la vista previa. <a href="ensayo-reflexivo.pdf" target="_blank">Haz clic aquí para abrirlo</a>.</p>
+                            </iframe>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- 2. INFORMÁTICA Y EDUCACIÓN -->
+        <section id="informatica-educacion">
+            <h2>2. Informática y Educación</h2>
+            <div class="activity-card">
+                <p>Sección dedicada a trabajos, ensayos y recursos vinculados al uso pedagógico de las tecnologías de la información y la comunicación (TIC) y el entorno digital.</p>
+                <p><em>Próximamente: incorporaré aquí los entregables y reflexiones correspondientes a esta asignatura.</em></p>
+            </div>
+        </section>
+
+        <!-- 3. ADMINISTRACIÓN ESCOLAR -->
+        <section id="administracion-escolar">
+            <h2>3. Administración Escolar</h2>
+            <div class="activity-card">
+                <p>Espacio destinado al análisis de la planificación, organización, normativas y gestión de instituciones y proyectos educativos.</p>
+                <p><em>Próximamente: incorporaré aquí las actividades, cuadros comparativos y reportes de esta cátedra.</em></p>
+            </div>
+        </section>
+
+        <!-- 4. MÚSICA Y CONTRABAJO -->
+        <section id="musica-profesional">
+            <h2>4. Música y Contrabajo</h2>
+            <div class="activity-card">
+                <p>Apartado dedicado a mi actividad como contrabajista y docente de música: repertorio sinfónico, estudios técnicos, proyectos y experiencia formativa.</p>
+                <p><em>Próximamente: añadiré aquí reseñas de presentaciones, repertorio y materiales vinculados a mi labor musical.</em></p>
+            </div>
+        </section>
     </main>
+
     <footer>
-        <p>Desarrollado para Teoría de las Organizaciones por Lesmes Landáez, Sección A1. Profa. Clorinda Maiuri. Universidad Central de Venezuela, Escuela de Educacion &copy; 2026</p>
+        <p>Portafolio Digital de Lesmes Landáez · Educación (UCV) &amp; Música · Caracas &copy; 2026</p>
     </footer>
 
     <script>
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
-    </script>
-<script>
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
-
-        // Detecta cuando bajas por la página para hacer el botón transparente
-        window.addEventListener('scroll', function() {
+        document.addEventListener('DOMContentLoaded', () => {
+            const sidebar = document.getElementById('sidebar');
             const menuBtn = document.querySelector('.menu-btn');
-            if (window.scrollY > 150) {
-                menuBtn.classList.add('scrolled');
-            } else {
-                menuBtn.classList.remove('scrolled');
-            }
-        });
-    </script>
-    <script>
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
+            const activitiesContent = document.getElementById('activitiesContent');
+            const activitiesHeader = document.querySelector('#teoria-organizaciones h2');
+            const sidebarLinks = document.querySelectorAll('aside nav a');
 
-        // Función para abrir/cerrar el despliegue de actividades
-        function toggleActivities() {
-            const content = document.getElementById('activitiesContent');
-            const header = document.querySelector('#actividades h2');
-            
-            content.classList.toggle('show');
-            header.classList.toggle('active');
-        }
+            // Abre o cierra el menú lateral
+            window.toggleMenu = function() {
+                if (sidebar) {
+                    sidebar.classList.toggle('active');
+                }
+            };
 
-        // Modificamos el comportamiento al hacer clic en el menú lateral para asegurar que se abra
-        document.querySelector('aside nav a[href="#actividades"]').addEventListener('click', function(e) {
-            const content = document.getElementById('activitiesContent');
-            const header = document.querySelector('#actividades h2');
-            
-            // Si está cerrado, lo abre automáticamente al seleccionarlo en el menú
-            if (!content.classList.contains('show')) {
-                content.classList.add('show');
-                header.classList.add('active');
-            }
-        });
+            // Abre o cierra el acordeón de Teoría de las Organizaciones
+            window.toggleActivities = function() {
+                if (activitiesContent) {
+                    activitiesContent.classList.toggle('show');
+                }
+                if (activitiesHeader) {
+                    activitiesHeader.classList.toggle('active');
+                }
+            };
 
-        // Transparencia del botón de menú al hacer scroll
-        window.addEventListener('scroll', function() {
-            const menuBtn = document.querySelector('.menu-btn');
-            if (window.scrollY > 150) {
-                menuBtn.classList.add('scrolled');
-            } else {
-                menuBtn.classList.remove('scrolled');
-            }
-        });
-    </script>
-    <script>
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
+            // Maneja clics en enlaces del menú lateral
+            sidebarLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    const isInsideActivities = [
+                        '#teoria-organizaciones',
+                        '#actividad1',
+                        '#investigacion-personal',
+                        '#ensayo-reflexivo'
+                    ].includes(href);
 
-        // Función para abrir/cerrar el despliegue de actividades manualmente desde su título
-        function toggleActivities() {
-            const content = document.getElementById('activitiesContent');
-            const header = document.querySelector('#actividades h2');
-            
-            content.classList.toggle('show');
-            header.classList.toggle('active');
-        }
+                    if (href && href.startsWith('#')) {
+                        const targetElement = document.querySelector(href);
 
-        // Hacer que CUALQUIER enlace del menú lateral relacionado con actividades abra el acordeón automáticamente
-        const sidebarLinks = document.querySelectorAll('aside nav a');
-        
-        sidebarLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
-                const href = this.getAttribute('href');
-                
-                // Si el enlace apunta a la sección de actividades o sus sub-elementos
-                if (href === '#actividades' || href === '#actividad1' || href === '#investigacion-personal') {
-                    const content = document.getElementById('activitiesContent');
-                    const header = document.querySelector('#actividades h2');
-                    
-                    // Si el contenido está oculto, lo abrimos antes de que la página navegue al ancla
-                    if (!content.classList.contains('show')) {
-                        content.classList.add('show');
-                        header.classList.add('active');
+                        if (isInsideActivities) {
+                            e.preventDefault();
+
+                            const wasClosed = activitiesContent && !activitiesContent.classList.contains('show');
+                            if (wasClosed) {
+                                activitiesContent.classList.add('show');
+                                if (activitiesHeader) activitiesHeader.classList.add('active');
+                            }
+
+                            if (targetElement) {
+                                const delay = wasClosed ? 350 : 50;
+                                setTimeout(() => {
+                                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                }, delay);
+                            }
+                        }
                     }
+
+                    if (sidebar) {
+                        sidebar.classList.remove('active');
+                    }
+                });
+            });
+
+            // Transparencia del botón de menú al hacer scroll
+            window.addEventListener('scroll', () => {
+                if (!menuBtn) return;
+                if (window.scrollY > 150) {
+                    menuBtn.classList.add('scrolled');
+                } else {
+                    menuBtn.classList.remove('scrolled');
                 }
             });
         });
-
-        // Transparencia del botón de menú al hacer scroll
-        window.addEventListener('scroll', function() {
-            const menuBtn = document.querySelector('.menu-btn');
-            if (window.scrollY > 150) {
-                menuBtn.classList.add('scrolled');
-            } else {
-                menuBtn.classList.remove('scrolled');
-            }
-        });
-    <script>
-        // Función para abrir/cerrar el menú lateral con el botón
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('active');
-        }
-
-        // Función para abrir/cerrar el despliegue de actividades
-        function toggleActivities() {
-            const content = document.getElementById('activitiesContent');
-            const header = document.querySelector('#actividades h2');
-            
-            content.classList.toggle('show');
-            header.classList.toggle('active');
-        }
-
-// Abrir automáticamente el acordeón y hacer scroll al hacer clic desde el menú lateral
-const sidebarLinks = document.querySelectorAll('aside nav a');
-
-sidebarLinks.forEach(link => {
-    link.addEventListener('click', function(e) {
-        const href = this.getAttribute('href');
-        
-        // Verificamos si el enlace pertenece a actividades o cualquiera de sus sub-ítems
-        if (href === '#actividades' || href === '#actividad1' || href === '#investigacion-personal' || href === '#ensayo-reflexivo') {
-            // Evitamos el salto brusco por defecto del navegador
-            e.preventDefault();
-
-            // Usamos querySelector con la clase correcta (.activities-content)
-            const content = document.querySelector('.activities-content');
-            const header = document.querySelector('#actividades h2');
-            
-            // Buscamos el elemento específico o la sección general
-            const targetElement = document.querySelector(href) || document.getElementById('actividades');
-
-            // 1. Abre el acordeón si está cerrado
-            if (content && !content.classList.contains('show')) {
-                content.classList.add('show');
-                if (header) header.classList.add('active');
-            }
-
-            // 2. Desplaza suavemente la vista hacia el sub-ítem exacto o la sección
-            if (targetElement) {
-                setTimeout(() => {
-                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }, 50);
-            }
-        }
-
-        // Cierra el menú lateral en dispositivos móviles
-        const sidebar = document.getElementById('sidebar');
-        if (sidebar) {
-            sidebar.classList.remove('active');
-        }
-    });
-});
-        // Hacer que la barra reaparezca al pasar el mouse por el borde derecho
-        sidebar.addEventListener('mouseenter', function() {
-            sidebar.classList.remove('scrolled-hidden');
-        });
     </script>
-    <script>
-// Script con tiempo de espera ajustado para que el acordeón abra por completo antes del scroll
-document.addEventListener('DOMContentLoaded', () => {
-    const sidebarLinks = document.querySelectorAll('aside nav a');
-    const activitiesContent = document.querySelector('.activities-content');
-    const activitiesHeader = document.querySelector('#actividades h2');
-    const sidebar = document.getElementById('sidebar');
-
-    sidebarLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
-            const href = this.getAttribute('href');
-
-            if (href && href.startsWith('#')) {
-                const targetElement = document.querySelector(href);
-
-                if (href === '#actividades' || href === '#actividad1' || href === '#investigacion-personal' || href === '#ensayo-reflexivo') {
-                    e.preventDefault();
-
-                    // 1. Abre el acordeón
-                    if (activitiesContent && !activitiesContent.classList.contains('show')) {
-                        activitiesContent.classList.add('show');
-                        if (activitiesHeader) activitiesHeader.classList.add('active');
-                    }
-
-                    // 2. Esperamos a que la animación CSS termine (350ms) antes de hacer el scroll exacto
-                    if (targetElement) {
-                        setTimeout(() => {
-                            targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                        }, 350); // <--- Aumentado a 350ms para sincronizar con la apertura total
-                    }
-                }
-            }
-
-            if (sidebar) {
-                sidebar.classList.remove('active');
-            }
-        });
-    });
-});
-</script>
 </body>
 </html>
