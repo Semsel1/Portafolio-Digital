@@ -206,5 +206,74 @@
             });
         });
     </script>
+<script>
+  function toggleMenu() {
+    const sidebar = document.getElementById('sidebar');
+    if (sidebar) {
+      sidebar.classList.toggle('active');
+    }
+  }
+
+  function toggleActivities() {
+    const content = document.getElementById('activitiesContent');
+    const header = document.querySelector('#teoria-organizaciones h2');
+    if (!content) return;
+
+    const isOpen = content.classList.contains('show');
+    content.classList.toggle('show', !isOpen);
+    if (header) {
+      header.classList.toggle('active', !isOpen);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const sidebar = document.getElementById('sidebar');
+    const menuBtn = document.querySelector('.menu-btn');
+    const sidebarLinks = document.querySelectorAll('aside nav a');
+
+    sidebarLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        const isInsideActivities = [
+          '#teoria-organizaciones',
+          '#actividad1',
+          '#investigacion-personal',
+          '#ensayo-reflexivo'
+        ].includes(href);
+
+        if (href && href.startsWith('#')) {
+          const targetElement = document.querySelector(href);
+
+          if (isInsideActivities) {
+            e.preventDefault();
+            const content = document.getElementById('activitiesContent');
+            const header = document.querySelector('#teoria-organizaciones h2');
+            const wasClosed = content && !content.classList.contains('show');
+
+            if (wasClosed) {
+              content.classList.add('show');
+              if (header) header.classList.add('active');
+            }
+
+            if (targetElement) {
+              setTimeout(() => {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }, wasClosed ? 300 : 50);
+            }
+          }
+        }
+
+        if (sidebar) {
+          sidebar.classList.remove('active');
+        }
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (!menuBtn) return;
+      menuBtn.classList.toggle('scrolled', window.scrollY > 150);
+    });
+  });
+</script>
 </body>
 </html>
