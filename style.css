@@ -243,7 +243,14 @@ section {
   border-radius: 12px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
-
+section {
+  background: var(--card-bg);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 1.5rem; /* <--- Agrega esta línea */
+}
 h2 {
   color: var(--dark-blue);
   border-bottom: 2px solid #e2e8f0;
@@ -302,12 +309,12 @@ footer {
   transition: color 0.2s ease;
 }
 
-#actividades h2:hover {
+#teoria-organizaciones h2:hover {
   color: #3b82f6;
 }
 
 /* Contenido oculto por defecto con transición fluida */
-.activities-content {
+#teoria-organizaciones h2 {
   max-height: 0;
   overflow: hidden;
   opacity: 0;
@@ -322,7 +329,7 @@ footer {
 }
 
 /* Rotación de la flecha indicadora */
-#actividades h2.active #arrow-icon {
+#teoria-organizaciones h2.active #arrow-icon {
   transform: rotate(180deg);
 }
 /* Contenedor del botón del PDF */
