@@ -235,14 +235,6 @@ main {
   margin: 2.5rem auto;
   padding: 0 1rem;
 }
-
-section {
-  background: var(--card-bg);
-  padding: 2rem;
-  margin-bottom: 1.5rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-}
 section {
   background: var(--card-bg);
   padding: 2rem;
@@ -299,8 +291,9 @@ footer {
   display: block;
   margin: 0 auto;
 }
-/* Título interactivo de actividades */
-#actividades h2 {
+
+/* Título interactivo de Teoría de las Organizaciones */
+#teoria-organizaciones h2 {
   cursor: pointer;
   user-select: none;
   display: flex;
@@ -314,18 +307,11 @@ footer {
 }
 
 /* Contenido oculto por defecto con transición fluida */
-#teoria-organizaciones h2 {
+.activities-content {
   max-height: 0;
   overflow: hidden;
   opacity: 0;
   transition: max-height 0.5s ease-in-out, opacity 0.3s ease-in-out, margin-top 0.3s ease;
-}
-
-/* Cuando se abre la sección */
-.activities-content.show {
-  max-height: 3000px; /* Suficiente espacio para todas las actividades futuras */
-  opacity: 1;
-  margin-top: 1.5rem;
 }
 
 /* Rotación de la flecha indicadora */
